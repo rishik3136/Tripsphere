@@ -1,0 +1,6 @@
+{
+  "name": "TripSphere",
+  "description": "TripSphere — Unified Bus, Train & Flight Booking Platform powered by a Python backend, normalized relational database, interactive seat booking, sandbox payments, PDF e-tickets, and Chart.js analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

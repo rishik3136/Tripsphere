@@ -1,0 +1,5 @@
+# Highlight Python as the primary repository language on GitHub
+*.ts linguist-detectable=false
+*.tsx linguist-detectable=false
+*.css linguist-detectable=false
+*.html linguist-detectable=false
